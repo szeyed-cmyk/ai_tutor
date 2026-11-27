@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+{% block title %}AI টিউটর - AI Tutor BD{% endblock %}
+
+{% block content %}
+<section class="tutor-page">
+    <div class="container">
+        <div class="tutor-header">
+            <h1>AI টিউটর</h1>
+            <div class="selectors">
+                <select id="classSelect" aria-label="Class">
+                    <option value="1">ক্লাস ১</option>
+                    <option value="2">ক্লাস ২</option>
+                    <option value="3">ক্লাস ৩</option>
+                    <option value="4">ক্লাস ৪</option>
+                    <option value="5">ক্লাস ৫</option>
+                    <option value="6" selected>ক্লাস ৬</option>
+                    <option value="7">ক্লাস ৭</option>
+                    <option value="8">ক্লাস ৮</option>
+                    <option value="9">ক্লাস ৯</option>
+                    <option value="10">ক্লাস ১০</option>
+                </select>
+                <select id="subjectSelect" aria-label="Subject">
+                    <option value="General">সাধারণ</option>
+                    <option value="Bangla">বাংলা</option>
+                    <option value="English">English</option>
+                    <option value="Mathematics">গণিত</option>
+                    <option value="Science">বিজ্ঞান</option>
+                    <option value="BGS">বাংলাদেশ ও বিশ্বপরিচয়</option>
+                    <option value="Religion">ধর্ম</option>
+                    <option value="ICT">ICT</option>
+                </select>
+                <select id="languageSelect" aria-label="Language">
+                    <option value="bn" selected>বাংলা</option>
+                    <option value="en">English</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="chat-container" id="chatContainer">
+            <div class="welcome-message">
+                <p>👋 স্বাগতম! আমি আপনার AI টিউটর।</p>
+                <p>ক্লাস ও বিষয় নির্বাচন করে প্রশ্ন করুন।</p>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <button id="voiceBtn" class="voice-btn" title="ভয়েস ইনপুট">🎤</button>
+            <textarea id="messageInput" placeholder="আপনার প্রশ্ন লিখুন বা মাইক চাপুন..." rows="2"></textarea>
+            <button id="sendBtn" class="btn-primary">পাঠান</button>
+        </div>
+        <div class="voice-status" id="voiceStatus"></div>
+    </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/chat.js"></script>
+{% endblock %}
